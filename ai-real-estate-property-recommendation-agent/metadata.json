@@ -1,0 +1,6 @@
+{
+  "name": "AI Real Estate Property Recommendation Agent",
+  "description": "Sakan AI: Elite conversational real estate advisor matching your natural language properties vision with 33 verified listings across Riyadh, Jeddah, and Dammam using smart score alignments.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,101 @@
+[
+  {
+    "id": "ui_ux_design",
+    "name": "UI/UX High-Fidelity Prototype",
+    "category": "Design",
+    "unit": "flat",
+    "price": 2500,
+    "description": "Custom UI/UX mobile or web layout wireframes using professional design standards.",
+    "suggestedQty": 1
+  },
+  {
+    "id": "website_page",
+    "name": "Standard Content Page",
+    "category": "Development",
+    "unit": "page",
+    "price": 600,
+    "description": "Fully designed and responsive static webpage with clean typography and assets.",
+    "suggestedQty": 1
+  },
+  {
+    "id": "ecommerce_module",
+    "name": "E-Commerce Integration",
+    "category": "Development",
+    "unit": "flat",
+    "price": 5000,
+    "description": "Multi-product inventory system, customer shopping carts, checkout, and inventory panel.",
+    "suggestedQty": 1
+  },
+  {
+    "id": "payment_gateway",
+    "name": "Payment Gateway Configuration",
+    "category": "Development",
+    "unit": "flat",
+    "price": 1800,
+    "description": "Integration of secure gateways (Mada, Visa, Apple Pay) via standard APIs (Stripe or Moyasar).",
+    "suggestedQty": 1
+  },
+  {
+    "id": "ai_chatbot",
+    "name": "AI Chatbot Integration",
+    "category": "AI Services",
+    "unit": "flat",
+    "price": 4500,
+    "description": "Gemini-powered natural language chatbot integrated into the frontend with client context.",
+    "suggestedQty": 1
+  },
+  {
+    "id": "basic_seo",
+    "name": "Basic SEO & Indexing Setup",
+    "category": "Marketing",
+    "unit": "flat",
+    "price": 1500,
+    "description": "Meta description generation, SEO heading hierarchies, XML sitemaps, and Google Search Console submissions.",
+    "suggestedQty": 1
+  },
+  {
+    "id": "content_writing",
+    "name": "Professional Multilingual Copywriting",
+    "category": "Marketing",
+    "unit": "page",
+    "price": 400,
+    "description": "Custom copywriting tailored for target pages in either Arabic or English with SEO integration.",
+    "suggestedQty": 1
+  },
+  {
+    "id": "branding_logo",
+    "name": "Branding & Logo Kit",
+    "category": "Design",
+    "unit": "flat",
+    "price": 1200,
+    "description": "Custom typography branding featuring 3 initial logo concepts, vector raw files, and a style guide.",
+    "suggestedQty": 1
+  },
+  {
+    "id": "standard_hosting",
+    "name": "Premium Cloud Hosting (Annual)",
+    "category": "Infrastructure",
+    "unit": "year",
+    "price": 1200,
+    "description": "Reliable containerized VPS hosting with auto-backups, global CDN, and free SSL configuration.",
+    "suggestedQty": 1
+  },
+  {
+    "id": "domain_setup",
+    "name": "Domain Registration (.com / .sa)",
+    "category": "Infrastructure",
+    "unit": "year",
+    "price": 150,
+    "description": "Domain naming lock, name servers matching, and client workspace DNS email records verification.",
+    "suggestedQty": 1
+  },
+  {
+    "id": "monthly_maintenance",
+    "name": "Monthly SLA Maintenance & Support",
+    "category": "Infrastructure",
+    "unit": "month",
+    "price": 800,
+    "description": "SLA contract support covering regular vulnerability patching, daily backups, and minor layout updates.",
+    "suggestedQty": 1
+  }
+]
